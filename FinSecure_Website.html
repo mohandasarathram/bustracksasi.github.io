@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FinSecure — Intelligent Banking & Transaction Management System</title>
+<style>
+:root{--bg:#e6e9f2;--blue:#0b3bbe;--navy:#101b3c;--muted:#69738e;--white:#f8faff;--shadow:10px 10px 24px #c7ccda,-10px -10px 24px #fff;--inset:inset 5px 5px 12px #c7ccda,inset -5px -5px 12px #fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--navy);font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:-30%;z-index:-1;background:radial-gradient(ellipse at 20% 25%,#c8d5ff 0,transparent 32%),radial-gradient(ellipse at 80% 55%,#d9cfff 0,transparent 35%),radial-gradient(ellipse at 50% 90%,#c4e5f8 0,transparent 32%);animation:flow 18s ease-in-out infinite alternate}
+@keyframes flow{to{transform:translate(5%, -3%) rotate(8deg)}}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}.brand{font-size:1.55rem;font-weight:850;letter-spacing:-1px;color:var(--blue)}.brand span{color:var(--navy);font-weight:650}.navlinks{display:flex;gap:26px;color:#4e5875;font-size:.93rem}.navlinks a:hover{color:var(--blue)}.btn{border:0;border-radius:14px;padding:13px 20px;background:var(--blue);color:white;font-weight:700;cursor:pointer;box-shadow:5px 5px 12px #c1c8dc,-3px -3px 8px #fff;transition:.25s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.secondary{background:var(--bg);color:var(--blue)}
+.hero{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:46px;padding:62px 0 76px}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#dce4ff;color:var(--blue);border-radius:999px;padding:8px 13px;font-size:.8rem;font-weight:750}.dot{width:8px;height:8px;border-radius:50%;background:#26b987}.hero h1{font-size:clamp(2.6rem,5.2vw,4.65rem);line-height:1.06;letter-spacing:-2.6px;margin:20px 0}.hero h1 em{font-style:normal;color:var(--blue)}.hero p{font-size:1.08rem;line-height:1.8;color:var(--muted);max-width:540px}.heroactions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.mini-trust{display:flex;gap:18px;margin-top:26px;color:#6c7690;font-size:.82rem;flex-wrap:wrap}.mini-trust span{display:flex;gap:6px;align-items:center}
+.panel{background:rgba(230,233,242,.78);border:1px solid rgba(255,255,255,.75);border-radius:26px;box-shadow:var(--shadow);padding:24px;backdrop-filter:blur(12px)}.dash-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.dash-top h3{margin:0;font-size:1.08rem}.pill{background:#e0e8ff;color:var(--blue);border-radius:99px;padding:7px 11px;font-size:.75rem;font-weight:700}.balance{background:linear-gradient(135deg,#0b3bbe,#4269e9);color:white;border-radius:20px;padding:23px;box-shadow:0 12px 25px #aab9ed}.balance small{opacity:.8}.amount{font-size:2.15rem;font-weight:800;margin:9px 0 16px;letter-spacing:-1px}.balancefoot{display:flex;justify-content:space-between;font-size:.82rem;opacity:.9}.stats{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:15px 0}.stat{padding:16px;border-radius:16px;box-shadow:var(--inset)}.stat small{color:var(--muted)}.stat strong{display:block;font-size:1.28rem;margin:7px 0}.positive{color:#159b70}.transactions{margin-top:15px}.tx{display:flex;align-items:center;justify-content:space-between;padding:12px 0;border-bottom:1px solid #d5dae6;gap:12px}.tx:last-child{border:0}.txleft{display:flex;align-items:center;gap:11px}.txicon{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;box-shadow:var(--shadow);font-size:1.1rem}.txname{font-weight:700;font-size:.88rem}.txdate{font-size:.75rem;color:var(--muted);margin-top:4px}.txamount{font-weight:800;font-size:.9rem}.section{padding:66px 0}.sectionhead{text-align:center;max-width:650px;margin:0 auto 38px}.sectionhead .eyebrow{margin-bottom:12px}.sectionhead h2{font-size:clamp(2rem,3.5vw,2.8rem);letter-spacing:-1.4px;margin:12px 0}.sectionhead p{color:var(--muted);line-height:1.7}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.feature{padding:26px;border-radius:22px;box-shadow:var(--shadow);background:rgba(230,233,242,.65);transition:.3s}.feature:hover{transform:translateY(-5px)}.featureicon{width:52px;height:52px;display:grid;place-items:center;border-radius:16px;background:#dce4ff;color:var(--blue);font-size:1.5rem}.feature h3{margin:18px 0 9px}.feature p{color:var(--muted);line-height:1.7;margin:0}.security{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}.securitycopy h2{font-size:2.4rem;letter-spacing:-1px}.securitycopy p{color:var(--muted);line-height:1.8}.securitylist{display:grid;gap:13px;margin-top:22px}.securityitem{display:flex;gap:12px;align-items:center;padding:15px;border-radius:15px;box-shadow:var(--shadow);font-weight:650}.check{color:#159b70;font-size:1.2rem}.securityvisual{min-height:310px;display:grid;place-items:center;position:relative}.shield{width:190px;height:220px;display:grid;place-items:center;font-size:5rem;color:var(--blue);background:linear-gradient(145deg,#f4f6ff,#d4ddf5);clip-path:polygon(50% 0,92% 18%,86% 66%,50% 100%,14% 66%,8% 18%);filter:drop-shadow(8px 10px 12px #b9c2d9)}.floatnote{position:absolute;padding:14px 17px;border-radius:15px;background:var(--bg);box-shadow:var(--shadow);font-weight:700;font-size:.83rem}.floatnote.one{top:20px;left:5%}.floatnote.two{bottom:24px;right:2%}.founders{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}.founder{padding:22px 14px;text-align:center;border-radius:18px;box-shadow:var(--shadow);background:rgba(230,233,242,.7)}.avatar{width:58px;height:58px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#d7e1ff,#c8c2f2);color:var(--blue);font-weight:850;font-size:1.2rem}.founder strong{display:block}.founder small{color:var(--muted);display:block;margin-top:5px}.cta{padding:38px;border-radius:26px;text-align:center;background:linear-gradient(135deg,#10265c,#0b3bbe);color:white;box-shadow:0 18px 32px #b9c5e5}.cta h2{font-size:2rem;margin:0 0 10px}.cta p{opacity:.82;line-height:1.7}.cta .btn{background:white;color:var(--blue);margin-top:12px}.footer{padding:30px 0 40px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#737c95;font-size:.85rem}.footer strong{color:var(--blue)}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:35px}.features{grid-template-columns:1fr 1fr}.security{grid-template-columns:1fr}.founders{grid-template-columns:repeat(3,1fr)}.navlinks{gap:14px}}
+@media(max-width:560px){.navlinks{display:none}.hero h1{letter-spacing:-1.5px}.features{grid-template-columns:1fr}.founders{grid-template-columns:repeat(2,1fr)}.panel{padding:16px}.amount{font-size:1.8rem}.section{padding:45px 0}.cta{padding:28px 18px}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="#home">FinSecure<span>.</span></a>
+  <nav class="navlinks"><a href="#features">Features</a><a href="#security">Security</a><a href="#transactions">Transactions</a><a href="#team">Founders</a></nav>
+  <a class="btn" href="#dashboard">Explore Demo</a>
+</header>
+<main>
+<section class="wrap hero" id="home">
+  <div>
+    <div class="eyebrow"><span class="dot"></span> Smart banking, made simple</div>
+    <h1>Banking that’s <em>intelligent.</em><br>Security that’s <em>strong.</em></h1>
+    <p>FinSecure is an intelligent banking and transaction management system concept designed to make tracking money, understanding activity, and managing everyday finances easier.</p>
+    <div class="heroactions"><a class="btn" href="#dashboard">View Dashboard →</a><a class="btn secondary" href="#features">Discover Features</a></div>
+    <div class="mini-trust"><span>✓ Easy transaction tracking</span><span>✓ Smart insights</span><span>✓ Security-first concept</span></div>
+  </div>
+  <div class="panel" id="dashboard">
+    <div class="dash-top"><h3>Financial Overview</h3><span class="pill">Demo Dashboard</span></div>
+    <div class="balance"><small>Available balance (sample)</small><div class="amount">₹ 84,250.00</div><div class="balancefoot"><span>••••  ••••  ••••  2841</span><span>↗ +8.4% this month</span></div></div>
+    <div class="stats"><div class="stat"><small>Total income</small><strong>₹ 42,500</strong><span class="positive">↑ 12.6%</span></div><div class="stat"><small>Total expenses</small><strong>₹ 18,240</strong><span style="color:#d47744">↓ 3.2%</span></div></div>
+    <div class="transactions" id="transactions"><div class="dash-top"><h3>Recent Transactions</h3><span class="pill">This week</span></div>
+      <div class="tx"><div class="txleft"><div class="txicon">🛍️</div><div><div class="txname">Shopping</div><div class="txdate">Today · 10:42 AM</div></div></div><div class="txamount">− ₹2,450</div></div>
+      <div class="tx"><div class="txleft"><div class="txicon">💼</div><div><div class="txname">Salary credit</div><div class="txdate">Yesterday · 9:15 AM</div></div></div><div class="txamount positive">+ ₹25,000</div></div>
+      <div class="tx"><div class="txleft"><div class="txicon">☕</div><div><div class="txname">Cafe</div><div class="txdate">Dec 12 · 4:20 PM</div></div></div><div class="txamount">− ₹380</div></div>
+    </div>
+  </div>
+</section>
+<section class="section wrap" id="features">
+  <div class="sectionhead"><div class="eyebrow">Core capabilities</div><h2>Everything in your finances, in one place</h2><p>Designed around a clear interface and helpful financial visibility.</p></div>
+  <div class="features">
+    <article class="feature"><div class="featureicon">📊</div><h3>Smart Analytics</h3><p>Understand spending patterns with a simple overview of income, expenses, and monthly trends.</p></article>
+    <article class="feature"><div class="featureicon">↔️</div><h3>Transaction Management</h3><p>Review transaction activity, organize records, and make everyday money movement easier to track.</p></article>
+    <article class="feature"><div class="featureicon">🔔</div><h3>Activity Alerts</h3><p>A concept for timely notifications that help users stay aware of account activity.</p></article>
+    <article class="feature"><div class="featureicon">🧠</div><h3>Intelligent Insights</h3><p>Highlight useful patterns and provide digestible summaries to support informed decisions.</p></article>
+    <article class="feature"><div class="featureicon">📱</div><h3>Responsive Design</h3><p>A clean experience across mobile phones, tablets, laptops, and desktop screens.</p></article>
+    <article class="feature"><div class="featureicon">🗂️</div><h3>Expense Organization</h3><p>Group spending into categories so financial activity feels more organized and transparent.</p></article>
+  </div>
+</section>
+<section class="section wrap" id="security">
+  <div class="security">
+    <div class="securitycopy"><div class="eyebrow">Security-focused design</div><h2>Confidence starts with clarity.</h2><p>FinSecure puts security awareness at the center of its interface. This project website is a front-end demonstration; real banking protection requires secure backend services, authentication, encryption, and regulatory compliance.</p>
+      <div class="securitylist"><div class="securityitem"><span class="check">✓</span> Secure authentication concept</div><div class="securityitem"><span class="check">✓</span> Privacy-aware account experience</div><div class="securityitem"><span class="check">✓</span> Transaction monitoring concept</div></div>
+    </div>
+    <div class="securityvisual"><div class="floatnote one">🔐 Security-first</div><div class="shield">✓</div><div class="floatnote two">🛡️ Protected experience</div></div>
+  </div>
+</section>
+<section class="section wrap" id="team">
+  <div class="sectionhead"><div class="eyebrow">Meet the team</div><h2>Project Founders</h2><p>FinSecure — Intelligent Banking &amp; Transaction Management System</p></div>
+  <div class="founders">
+    <div class="founder"><div class="avatar">S</div><strong>Sophia</strong><small>Founder</small></div>
+    <div class="founder"><div class="avatar">S</div><strong>Swapnika</strong><small>Founder</small></div>
+    <div class="founder"><div class="avatar">N</div><strong>Navya</strong><small>Founder</small></div>
+    <div class="founder"><div class="avatar">R</div><strong>Ram Raj</strong><small>Founder</small></div>
+    <div class="founder"><div class="avatar">B</div><strong>Bhargav</strong><small>Founder</small></div>
+  </div>
+</section>
+<section class="wrap section"><div class="cta"><h2>Manage money with a smarter view.</h2><p>Explore the FinSecure interface and discover a simplified approach to banking and transactions.</p><a class="btn" href="#dashboard">Back to Dashboard ↑</a></div></section>
+</main>
+<footer class="wrap footer"><div><strong>FinSecure.</strong> Intelligent Banking &amp; Transaction Management System</div><div>Student project prototype · Sample data only · © 2026</div></footer>
+</body>
+</html>
