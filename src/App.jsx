@@ -7,8 +7,12 @@ import BusDetails from './pages/BusDetails';
 import About from './pages/About';
 
 export default function App() {
+  const basename = window.location.pathname.startsWith('/bustracksasi.github.io/')
+    ? '/bustracksasi.github.io'
+    : '/';
+
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={basename}>
       <ScrollToTop />
       <Routes>
         <Route element={<Layout />}>
